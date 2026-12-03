@@ -38,42 +38,41 @@ POSTS = [
         ],
         "cites": ["learn-genetics", "clemson-ginkgo"],
         "body": """
-<p>I was twelve when I decided I wanted to be my biology teacher.</p>
-<p>Ms. Butler and I shared a last name, and maybe that made it easier to picture. She was young and quick, with freckles and a smile you could see in her eyes even when she wore a mask. She talked about biology as if teaching it was the luckiest job in the world. Until that year I had answered every "what do you want to be?" with "an artist." Her class gave me a second answer.</p>
+<p>I think I met my future self.</p>
+<p>Maybe it was our shared last name or our similar look, but at twelve years old I felt I was destined to be Ms. Butler. She was cool and smart, and she radiated every drop of certainty that I seemed to lack. Her face was splashed with freckles, and she smiled even when people couldn't see it beneath her mask. When I was little, I wanted to be an artist when I grew up. Her class gave me a second answer.</p>
 
 <h2>What is the cell cycle? The lesson that hooked me</h2>
-<p>Her first big lesson was the cell cycle.</p>
-<p>The cell cycle is the loop a cell goes through to grow, copy its DNA and split into two new cells. It has a long growing stretch called interphase, then mitosis, where the copied chromosomes are pulled apart, then the final pinch that makes two cells. That morning it sounded like a foreign language to me. Elementary school had given me the water cycle and the animal groups, and here was a whole world happening inside every living thing.</p>
-<p>I didn't understand half of it, and I loved it anyway. Each stage looked like a scene to me. The chromosomes lined up, pulled apart and settled into new homes like dancers in a performance someone had planned with care. My hands were used to paintbrushes and pencils, and biology felt familiar to them. It was the art of life.</p>
+<p>On a warm August morning, my new biology teacher began her lesson.</p>
+<p>She covered the cell cycle, a topic so foreign that I was baffled. The cell cycle is the loop a cell goes through to grow, copy its DNA and split into two new cells. Before her class, my elementary school's science education had left me with little more than the rain cycle and my animal groups. Ms. Butler's lesson was closer to an alien language than any English I had ever heard, but I was enthralled.</p>
+<p>There was something familiar about microbial life. The harmonic dance within each cell is unique, yet, like a neoclassical painting, intricate and deliberate. Biology felt nostalgic in these hands so used to paintbrushes and pencils, because it's the art of life.</p>
 
 <h2>Strawberry DNA extraction: the day I saw DNA</h2>
-<p>For weeks Ms. Butler promised us a lab that would change how we thought about living things.</p>
-<p>When the day came, the room was buzzing. We mashed strawberries, mixed in our solution, poured it into vials and waited. Then a cloudy white tangle started to rise. Ms. Butler threw her arms in the air. "Isn't it amazing? That stringy, goopy stuff is the DNA!"</p>
-<p>Until then DNA had been a word in a textbook and a twisted ladder in a diagram. Now it was something I could see in a tube on my desk. That gap between the word and the thing has stuck with me ever since, and it is the gap I try to close with every painting.</p>
+<p>For weeks Ms. Butler had been hyping up the experiment.</p>
+<p>A joyful buzz filled the room, because that day we were extracting DNA from strawberries. We poured our soupy solution into a vial and stirred. "Isn't it amazing?" Ms. Butler exclaimed, arms thrown in the air and grinning from ear to ear. "That stringy, goopy stuff is the DNA!"</p>
 
 <h2>How to extract DNA from strawberries at home</h2>
 <p>You can run this lab in a kitchen.</p>
 <p>The University of Utah's Genetic Science Learning Center lists strawberries among the foods you can pull DNA from, and its steps work with basic supplies.{c1}</p>
 <ul>
-  <li><strong>Mash:</strong> blend or crush the fruit with a little salt and cold water.</li>
+  <li><strong>Mash:</strong> blend the fruit with a little salt and cold water.</li>
   <li><strong>Soap:</strong> stir in liquid dish detergent and let it sit for 5 to 10 minutes. The soap breaks open the cell and nuclear membranes so the DNA can come out.</li>
   <li><strong>Enzyme:</strong> add a pinch of meat tenderizer or a splash of pineapple juice. It cuts away the proteins wrapped around the DNA.</li>
   <li><strong>Alcohol:</strong> pour rubbing alcohol slowly down the side of the glass so it floats on top. The DNA clumps into white strings where the two layers meet.</li>
 </ul>
-<p>The salt from the first step helps the strands stick together once the alcohol hits them.{c1} One honest footnote: the white strings are a mix of DNA and RNA, since the steps pull out both.{c1}</p>
+<p>The salt from the first step helps the strands stick together once the alcohol hits them.{c1} The white strings are a mix of DNA and RNA, since the steps pull out both.{c1}</p>
 
 <h2>Why I gave my teacher a ginkgo tree</h2>
-<p>Ms. Butler and I bonded over ginkgo trees.</p>
-<p>After class we would talk about them, the fan-shaped leaves and the way the whole tree turns gold in the fall and drops its leaves almost at once. A ginkgo is a living fossil. It is the only surviving species of a group of trees older than the dinosaurs, and its genetics have stayed the same for more than 180 million years.{c2} I loved that something so ancient was growing on ordinary streets.</p>
-<p>At the end of the year she left for graduate school, and I knew I might never see her again. So I bought two ginkgo saplings. I gave one to her, and the other grows in my yard. Every spring it puts out new leaves and stands a little taller, and I hope hers is still growing somewhere.</p>
+<p>Early on, Ms. Butler and I bonded over ginkgo trees.</p>
+<p>Our discussions after class went on and on about the ancient tree species. A ginkgo is a living fossil, the only surviving species of a group of trees older than the dinosaurs, with fan-shaped leaves that turn gold in the fall.{c2} She was young and passionate, and her affection for her field was contagious.</p>
+<p>At the end of the year, she was off to graduate school and I was off to seventh grade. I wasn't sure I would ever see her again, so as a parting gift I bought two ginkgo saplings. One I gave to her, and the other found its home in my yard. Every spring, the ginkgo outside my window grows its leaves, its trunk a little taller than the year before. I think of its potted twin and wonder if its roots took hold in her mind as they have in mine.</p>
 
 <h2>Amoeba Sisters videos and other ways I kept learning</h2>
-<p>Her class ended in May, but my curiosity kept going.</p>
-<p>I watched Amoeba Sisters videos and science documentaries until they played in the background of my afternoons. Since then I have taken every science class I could fit into my schedule, and the summer before my senior year I spent six weeks studying melanoma in a cancer research lab at UAMS.</p>
+<p>Outside of Ms. Butler's class, I was hooked.</p>
+<p>Endless Amoeba Sisters videos and science documentaries filtered across my screen. Years later, that little ripple of inspiration has only grown. I've taken every science course I could spare time for, and the summer before my senior year I spent six weeks studying melanoma in a cancer research lab at UAMS.</p>
 
 <h2>From biology class to science art</h2>
-<p>Years later, I noticed that a lot of my classmates saw science very differently than I did.</p>
-<p>To them, biology and chemistry were a dragon to fight every semester. I understood why. Once biology moves inside the cell, it can feel like a list of words to memorize. That is why I started <a href="exhibit.html">painting the cell cycle</a>, protein synthesis and cancer cells, each with a short title card that explains what is happening. Ms. Butler showed me that science has its own beauty, the way Monet's water lilies do. Petri Palette is my way of passing that on.</p>
+<p>Many of my classmates didn't see the beauty of science the way I do.</p>
+<p>Many of my peers saw their biology or chemistry course as a dragon to be slain each semester. I believe science is most inspiring when its wonder is witnessed visually. So I returned to my roots: art. I pulled out my palette and got to work in the afternoon sun in my room, and from protein synthesis to cancer cells, I <a href="exhibit.html">painted</a>. Just like Monet's water lilies, science has its own beauty, and Ms. Butler helped me find it.</p>
 """,
     },
     {
@@ -95,17 +94,16 @@ POSTS = [
         ],
         "cites": ["nagb", "gallegos", "potvin", "ainsworth"],
         "body": """
-<p>Ask a room of high school students whether biology is hard, and plenty of hands go up.</p>
-<p>A lot of my friends feel that way. Some of them decided years ago that science was for other people, people who were smarter or more naturally gifted. I know the feeling, because I had it once. When I was younger I thought science might not be for me because I didn't feel smart enough.</p>
+<p>I used to think science wasn't for me.</p>
+<p>I felt that I wasn't smart enough. Some of my friends still feel that way about science and biology. I made Petri Palette for students in middle school and high school who have always felt that science wasn't for them, to show them that it isn't all that they had put it on the mighty pedestal to be. Really, it's for everybody.</p>
 
 <h2>Is biology hard, or does it just feel that way?</h2>
-<p>Biology starts out friendly.</p>
-<p>In elementary school it is the water cycle, animal groups and the parts of a flower. You can see all of it. Then the subject shrinks down to the microscopic level, to chromosomes, enzymes and proteins nobody in the room has ever seen. At that point a lot of students stop seeing biology as something that happens in the real world. They start treating it as a list of words to memorize for the test.</p>
-<p>Memorizing words you can't picture is hard. That's the part of biology that turns people away, and it says very little about whether they could understand the science.</p>
+<p>Biology starts out with things you can see.</p>
+<p>Biology is often seen as hard because it gets down to the microscopic level. Instead of anatomy or the rain cycle, it moves to the small chemical level, where it's seen as memorization rather than application in the real world.</p>
 
 <h2>Why is biology so hard once it reaches the cell?</h2>
-<p>Researchers have watched this happen for years.</p>
-<p>A review of twelve years of studies found that students' interest in science and technology falls as they move up through school.{c3} That slide lines up with the years when science moves from things students can observe to processes they can only imagine. When I talk to classmates, they describe biology and chemistry as a dragon they have to fight every semester. Many of them dread the class before it even starts.</p>
+<p>Researchers have seen the same pattern.</p>
+<p>A review of twelve years of studies found that students' interest in science and technology falls as they move up through school.{c3} Many of my peers see their biology or chemistry course as a dragon to be slain each semester. Their language is full of dread as they trudge to class, dragging their bags behind them.</p>
 
 <h2>Is biology hard in high school? What the national numbers say</h2>
 <p>The 2024 Nation's Report Card tested eighth grade science for the first time since the pandemic.</p>
@@ -114,25 +112,25 @@ POSTS = [
   <li><strong>Enjoy science activities:</strong> 52% in 2019, 42% in 2024.{c2}</li>
   <li><strong>Interested in what they learn in science class:</strong> 47% in 2019, 39% in 2024.{c2}</li>
 </ul>
-<p>Those students are starting high school now. Many of them will walk into biology already sure it isn't for them.</p>
+<p>Those students are starting high school now.</p>
 
 <h2>Girls in STEM and the students who rule themselves out</h2>
-<p>Some students give up on science before they even try it.</p>
-<p>They hear, in small ways, that science belongs to someone else. It might be about being a girl, about where they come from or about a belief that they aren't smart enough. The 2024 results showed girls' science scores falling 5 points since 2019, compared with 3 points for boys.{c2} I care about this one personally. I want the next girl who loves to draw to know she is smart enough to be a scientist too.</p>
+<p>Some students cut themselves off before they even start.</p>
+<p>Students are often pressured by their gender, race, socioeconomic status and their own sense of how smart they are, so they cut themselves off before they have touched the surface of STEM. The 2024 results showed girls' science scores falling 5 points since 2019, compared with 3 points for boys.{c2} I want to convince the next little girl who loves to draw that she is brilliant enough to be a scientist.</p>
 
 <h2>Why is science important if you don't plan to be a scientist?</h2>
-<p>Science belongs to everybody.</p>
-<p>It explains how your body fights an infection, why a medicine works and what a doctor means by a diagnosis. You don't need to work in a lab for that to matter. I hope students who feel shut out of science can see that it was never up on a pedestal to begin with.</p>
+<p>Science is for everybody.</p>
+<p>I want students to see that biological activities really do happen inside them. I hope that changes how students see biology and the sciences, and maybe it influences some of them to become scientists or work in the medical field.</p>
 
 <h2>How to study biology with pictures</h2>
-<p>Here is what helped me, and what I built Petri Palette around.</p>
-<p>When I study a process, I try to see it. I picture interphase as a stringy ball of yarn and prophase as loose, floating X shapes. Scientists think this way too. A 2011 paper in the journal Science argued that drawing belongs in science class beside reading and writing, because scientists explain their ideas with pictures.{c4}</p>
+<p>I believe science is most inspiring when its wonder is witnessed visually.</p>
+<p>When I paint a stage, I try to feel out what the abstract view of it would be. I think of interphase as stringy, wound up like a ball of yarn, and prophase as loose and floaty. A 2011 paper in the journal Science argued that drawing belongs in science class beside reading and writing, because scientists explain their ideas with pictures.{c4}</p>
 <ul>
-  <li><strong>Draw the process:</strong> sketch each stage, even badly, before you memorize its name.</li>
-  <li><strong>Give it a feeling:</strong> decide what each stage looks like in motion. Bouncy, pinched, tangled.</li>
-  <li><strong>Write a title card:</strong> explain each stage in two or three plain sentences, the way a museum label would.</li>
+  <li><strong>Draw the process:</strong> sketch each stage before you memorize its name.</li>
+  <li><strong>Give it a feeling:</strong> stringy, floaty, bouncy, pinched.</li>
+  <li><strong>Write a title card:</strong> a brief synopsis of what happens in that stage.</li>
 </ul>
-<p>My paintings are there for the same reason. Each one shows a stage of a cell's life at a size you can study, with a title card beside it, so the words on the page finally have a picture to go with them.</p>
+<p>That is what my paintings are for. This is what these processes look like, and maybe seeing them helps in the classroom.</p>
 """,
     },
     {
@@ -154,43 +152,42 @@ POSTS = [
         ],
         "cites": [],
         "body": """
-<p>Every painting in my exhibit starts the same way.</p>
-<p>I start with a feeling. Before I mix a single color, I try to sense what a stage of a cell's life would feel like if you could watch it happen. Then I paint that, and I write a short card that explains the science. If you have a cell project coming up for class, here is how I work, plus a few ideas you can borrow.</p>
+<p>I typically try to feel out how the abstract view of a cell would look.</p>
+<p>For example, I think of interphase, part of cellular mitosis, as stringy and wound up like a ball of yarn. I try to capture the essence of that cellular activity. Then I make a little card that gives a brief synopsis of what happens in that activity. If you have a cell project coming up for class, here is how I work, plus a few ideas you can borrow.</p>
 
 <h2>Cell project ideas that start with a feeling</h2>
-<p>The textbook diagram is a good starting point, but it rarely sticks.</p>
-<p>Diagrams are built to label parts. A project can do something a diagram can't: show what the process is like. So before you choose materials, write one or two words for the mood of your cell or stage. A nucleus coming apart is loose and floaty. A cell about to split is pinched. Those words will guide every choice you make after that, from color to texture to layout.</p>
+<p>Before I paint, I write down how each stage should feel.</p>
+<p>My notes for mitosis read like stage directions: stringy and jumbled for interphase, loose and floaty for prophase, bouncy for anaphase, pinched for telophase. Picking one or two words like these gives a project a direction before you choose a single color.</p>
 
 <h2>What is interphase? Painting a ball of yarn</h2>
-<p>Interphase is a good place to start.</p>
-<p>Interphase is the long stretch before a cell divides, when it grows and copies its DNA. The chromosomes are loose and tangled at this point, so no single one stands out. When I thought about it, I pictured a ball of yarn that had come unwound, stringy and jumbled. So my interphase painting has a dark green nucleus full of tangled yellow and red strands, with two small blue centrosomes above it. You can see it in <a href="exhibit.html#interphase">my exhibit</a>.</p>
+<p>Interphase is the stretch when a cell grows and copies its DNA.</p>
+<p>The chromosomes are loose and tangled, so no single one stands out yet. My interphase painting shows a round yellow cell with a pale green center, a dark green nucleus full of tangled yellow and red strands, and two small blue centrosomes above it. You can see it in <a href="exhibit.html#interphase">my exhibit</a>.</p>
 
 <h2>The stages of mitosis, one painting at a time</h2>
 <p>Mitosis is how one cell becomes two.</p>
-<p>After interphase come prophase, metaphase, anaphase and telophase. In my notes each stage reads like a stage direction: interphase is stringy and jumbled, prophase is loose and floaty, anaphase is bouncy, telophase is pinched. In prophase the copied chromosomes coil up tight enough to see, so I painted them as small X shapes floating free, with a dashed line where the nucleus is breaking apart. That one is <a href="exhibit.html#prophase">in my exhibit</a> too.</p>
-<p>Human cells carry 46 chromosomes. I paint only a handful, because a crowded painting is as hard to read as a crowded diagram. Leaving things out on purpose makes a science project easier to read.</p>
+<p>After interphase come prophase, metaphase, anaphase and telophase. In prophase the copied chromosomes coil up tight enough to see, so I painted them as small X shapes floating free, with a dashed line where the nucleus is breaking apart. That one is <a href="exhibit.html#prophase">in my exhibit</a> too.</p>
+<p>Human cells carry 46 chromosomes, so I painted only a handful to keep each stage easy to read.</p>
 
 <h2>How to draw a cell people can read</h2>
-<p>A cell drawing works when someone can tell what is happening at a glance.</p>
+<p>Here is what I keep in mind.</p>
 <ul>
-  <li><strong>Pick one moment:</strong> show a single stage or event instead of the whole cell at once.</li>
-  <li><strong>Use fewer parts:</strong> draw only the pieces that matter for that moment.</li>
-  <li><strong>Let color do the labeling:</strong> give each structure its own color and keep it the same across every drawing.</li>
-  <li><strong>Add a title card:</strong> two or three plain sentences on what is happening and one thing to look for.</li>
+  <li><strong>Pick one moment:</strong> show a single stage instead of the whole cycle at once.</li>
+  <li><strong>Use fewer parts:</strong> paint only the pieces that matter for that stage.</li>
+  <li><strong>Add a title card:</strong> a brief synopsis of what happens, plus one thing to look for.</li>
 </ul>
 
 <h2>Animal cell project ideas you can borrow</h2>
-<p>Here are a few ideas that come from my own series.</p>
+<p>These ideas come from my own series.</p>
 <ul>
-  <li><strong>A stage-by-stage series:</strong> one small canvas for each stage of mitosis, hung in order like a comic strip.</li>
-  <li><strong>A cell through goggles:</strong> paint a pair of lab goggles and fill the lenses with what a scientist might see. My first one shows cancer cells as hundreds of dots in every size, packed in with no pattern.</li>
+  <li><strong>A stage-by-stage series:</strong> one painting for each stage of mitosis, hung in order.</li>
+  <li><strong>A cell through goggles:</strong> paint a pair of lab goggles and fill the lenses with cells. My first one shows cancer cells as hundreds of dots in every size, packed in with no pattern.</li>
   <li><strong>The path of a protein:</strong> follow a gene from DNA to RNA to the Golgi apparatus, which packages the finished protein.</li>
-  <li><strong>A museum wall:</strong> frame your work and write a museum label for each piece, then let classmates walk through it.</li>
+  <li><strong>A museum wall:</strong> frame your work and write a museum label for each piece.</li>
 </ul>
 
 <h2>Science art has a long history</h2>
-<p>Painting cells may sound unusual, but scientists have done it for centuries.</p>
-<p>Before cameras could see through a microscope, scientists drew what they saw by hand. Robert Hooke sketched cork cells in 1665, and Walther Flemming drew cell division in 1882. Artists today paint cells, neurons and proteins too, and I gathered some of my favorites on <a href="artists.html">my artists page</a>. When you turn a cell into art for a class project, you join a very old tradition.</p>
+<p>Scientists have drawn cells for centuries.</p>
+<p>Robert Hooke sketched cork cells in 1665, and Walther Flemming drew cell division in 1882. Artists today paint cells, neurons and proteins too, and I gathered some of my favorites on <a href="artists.html">my artists page</a>. Art's purpose is to capture and recreate life itself, and biology studies life itself, so to me they are kind of one and the same.</p>
 """,
     },
 ]
