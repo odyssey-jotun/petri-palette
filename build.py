@@ -8,7 +8,8 @@ copy live in this file too, so a correction is made once.
 
 Lily's paintings: drop each scanned painting into images/art/ as a .webp or
 .jpg (about 1200px on the long side, portrait 4:5 looks best) and set its file
-name in "art" on the piece below. Until then the frame shows a line drawing.
+name in "art" on the piece below. Add a piece only once its painting is
+scanned: the site shows no "coming soon" placeholders.
 
 Button labels stay short: two or three words, four syllables at most
 ("View gallery", "Read the research"). Longer labels are too much to take in
@@ -36,7 +37,7 @@ SOURCES = {
 
 # ---------------------------------------------------------------- the exhibit
 # Each series is one wall of the exhibit. Each piece is one painting.
-# "art": file name in images/art/ once Lily's painting is scanned, else None.
+# "art": file name in images/art/ of the scanned painting.
 # "title" stays as the subject until Lily names the painting.
 SERIES = [
     {"id": "protein-transcription", "name": "Protein Transcription",
@@ -52,7 +53,7 @@ SERIES = [
           "see": "Look for the stacked sacs and the round vesicles around them."},
      ]},
     {"id": "mitosis", "name": "Mitosis",
-     "intro": "One cell becoming two, painted as five stages. Human cells carry 46 chromosomes, so I painted only a handful to keep each stage easy to read.",
+     "intro": "How one cell gets ready to become two. Human cells carry 46 chromosomes, so I painted only a handful to keep each stage easy to read.",
      "pieces": [
          {"id": "interphase", "title": "Interphase", "meta": "Before mitosis", "draw": "interphase", "art": ("interphase.webp", 900, 900),
           "alt": "a round yellow cell with a pale green center, a dark green nucleus holding tangled yellow and red strands, and two small blue centrosomes with fine fibers above it",
@@ -62,15 +63,6 @@ SERIES = [
           "alt": "a round yellow cell with a deep teal center, a lighter teal nucleus outlined in dashed yellow holding six small navy and pink X-shaped chromosomes, and two pale green centrosomes with fine spindle fibers curving around it",
           "text": "The copied chromosomes coil up tight enough to see, the nuclear envelope starts to break apart, and spindle fibers begin to form between the centrosomes at opposite ends of the cell.",
           "see": "Look for the X-shaped chromosomes floating free and the dashed line where the nucleus is coming apart."},
-         {"id": "metaphase", "title": "Metaphase", "meta": "Stage 2", "draw": "metaphase", "art": None,
-          "text": "The chromosomes line up across the middle of the cell. Each one is two identical sister chromatids joined at the center, with spindle fibers attached from both sides.",
-          "see": "Look for the line of chromosomes down the middle."},
-         {"id": "anaphase", "title": "Anaphase", "meta": "Stage 3", "draw": "anaphase", "art": None,
-          "text": "The spindle fibers pull the sister chromatids apart, and each half moves toward an opposite end of the cell.",
-          "see": "Look for the chromatids pulling away from each other."},
-         {"id": "telophase", "title": "Telophase", "meta": "Stage 4", "draw": "telophase", "art": None,
-          "text": "A new nucleus forms at each end, and the cell pinches in at the middle until it splits into two cells.",
-          "see": "Look for the pinch in the middle."},
      ]},
     {"id": "goggle-series", "name": "The Goggle Series",
      "intro": "Cells seen through a pair of lab goggles, starting with cells that will not stop dividing.",
@@ -82,7 +74,7 @@ SERIES = [
      ]},
 ]
 N_PIECES = sum(len(s["pieces"]) for s in SERIES)
-WORDS = {2: "two", 3: "three", 7: "seven", 8: "eight", 9: "nine", 10: "ten", 11: "eleven", 12: "twelve"}
+WORDS = {2: "two", 3: "three", 4: "four", 5: "five", 6: "six", 7: "seven", 8: "eight", 9: "nine", 10: "ten", 11: "eleven", 12: "twelve"}
 
 # ---------------------------------------------------------------- helpers
 CSS = None
@@ -186,7 +178,7 @@ def crumbs(name, path):
         {"@type": "ListItem", "position": 2, "name": name, "item": SITE + path}]}
 
 
-PAGES = [("index.html", "Home"), ("exhibit.html", "Exhibit"), ("artists.html", "Artists"), ("research.html", "Research"), ("about.html", "About")]
+PAGES = [("index.html", "Home"), ("exhibit.html", "Exhibit"), ("artists.html", "Artists"), ("research.html", "Research"), ("about.html", "About"), ("blog.html", "Blog")]
 
 
 def wordmark():
@@ -348,12 +340,11 @@ def draw(kind):
 
 
 def piece_html(p):
-    if p["art"]:
-        src, w, h = p["art"]
-        frame = (f'<figure class="frame art" style="aspect-ratio:{w}/{h}"><img src="images/art/{src}" width="{w}" height="{h}" '
-                 f'alt="My painting: {p["alt"]}" loading="lazy" decoding="async"></figure>')
-    else:
-        frame = f'<figure class="frame">{draw(p["draw"])}<figcaption class="soon">Painting coming soon</figcaption></figure>'
+    if not p["art"]:
+        raise SystemExit(f'{p["id"]} has no painting yet. Leave it off the exhibit until it is scanned.')
+    src, w, h = p["art"]
+    frame = (f'<figure class="frame art" style="aspect-ratio:{w}/{h}"><img src="images/art/{src}" width="{w}" height="{h}" '
+             f'alt="My painting: {p["alt"]}" loading="lazy" decoding="async"></figure>')
     see = f'\n          <p class="see">{p["see"]}</p>' if p["see"] else ""
     return f"""      <article class="piece" id="{p["id"]}">
         {frame}
@@ -513,7 +504,7 @@ def index():
       <a class="card" href="exhibit.html#mitosis">
         <div class="icon">{ICON_SPLIT}</div>
         <h3>Mitosis</h3>
-        <p>Interphase, prophase, metaphase, anaphase and telophase, painted stage by stage.</p>
+        <p>Interphase and prophase, the first steps of one cell becoming two.</p>
       </a>
       <a class="card" href="exhibit.html#goggle-series">
         <div class="icon">{ICON_GOGGLES}</div>
@@ -558,7 +549,7 @@ def index():
 def exhibit():
     t = f"Cell Paintings: The Stages of Mitosis and Protein Synthesis | {SITE_NAME}"
     d = ("My science art exhibit: paintings of "
-         "the five stages of mitosis, protein synthesis and cancer cells, each with a plain-language title card.")
+         "mitosis, protein synthesis and cancer cells, each with a plain-language title card.")
     items = [{"@type": "ListItem", "position": i, "name": p["title"], "url": SITE + "exhibit.html#" + p["id"]}
              for i, p in enumerate((p for s in SERIES for p in s["pieces"]), 1)]
     schema = [page_schema("CollectionPage", "exhibit.html", t, d,
@@ -1038,8 +1029,124 @@ def research():
         note="Photos: Unsplash (Eri Pan&ccedil;i, Caroline Badran, Egor Myznik, Trust Katsande, Madalyn Cox).") + "\n</main>\n" + foot()
 
 
+# ---------------------------------------------------------------- blog
+# Posts live in posts.py. Each is one column: title, date, one picture, the post, citations.
+from posts import POSTS, CITES
+
+
+def nice_date(iso):
+    y, m, d = (int(x) for x in iso.split("-"))
+    months = ["January", "February", "March", "April", "May", "June", "July", "August",
+              "September", "October", "November", "December"]
+    return f"{months[m - 1]} {d}, {y}"
+
+
+def post_img(p, eager=False):
+    src, w, h, alt = p["img"]
+    load = 'fetchpriority="high"' if eager else 'loading="lazy"'
+    cls = "post-img art" if src.startswith("art/") else "post-img"
+    return (f'<figure class="{cls}"><img src="images/{src}" width="{w}" height="{h}" alt="{alt}" '
+            f'{load} decoding="async"></figure>')
+
+
+def keyword_comment(p):
+    rows = "\n".join(f"  {k} | {v}/mo | KD {kd} | {use}" for k, v, kd, use in p["keywords"])
+    return f"<!-- Keywords (Ahrefs, US, {p['date']}):\n{rows}\n-->\n"
+
+
+def post_page(p):
+    path = p["slug"] + ".html"
+    t = f'{p["title"]} | {SITE_NAME}'
+    body = p["body"]
+    for i, key in enumerate(p["cites"], 1):
+        body = body.replace("{c%d}" % i, f'<sup class="cite"><a href="#cite-{i}" aria-label="Citation {i}">{i}</a></sup>')
+    assert "{c" not in body, p["slug"] + ": a citation number has no source"
+    src = p["img"][0]
+    schema = [{"@type": "BlogPosting", "@id": SITE + path + "#post", "url": SITE + path,
+               "headline": p["title"], "description": p["desc"], "datePublished": p["date"], "dateModified": p["date"],
+               "image": SITE + "images/" + src, "author": {"@id": SITE + "#lily"},
+               "publisher": {"@id": SITE + "#lily"}, "isPartOf": {"@id": SITE + "#site"},
+               "mainEntityOfPage": SITE + path, "inLanguage": "en-US",
+               "keywords": ", ".join(k for k, *_ in p["keywords"] if not k.startswith("skipped"))},
+              {"@type": "BreadcrumbList", "itemListElement": [
+                  {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE},
+                  {"@type": "ListItem", "position": 2, "name": "Blog", "item": SITE + "blog.html"},
+                  {"@type": "ListItem", "position": 3, "name": p["title"], "item": SITE + path}]}]
+    pre = f'<link rel="preload" as="image" type="image/webp" href="images/{src}" fetchpriority="high">\n'
+    cites = ""
+    if p["cites"]:
+        lis = "\n".join(f'      <li id="cite-{i}">{CITES[k]}</li>' for i, k in enumerate(p["cites"], 1))
+        cites = f"""
+<section class="refs">
+  <div class="wrap post-col">
+    <h2>Citations</h2>
+    <ol>
+{lis}
+    </ol>
+  </div>
+</section>
+"""
+    html = head(t, p["desc"], path, schema, preload_html=pre).replace('<meta property="og:type" content="website">', '<meta property="og:type" content="article">')
+    html = html.replace("<!DOCTYPE html>\n", "<!DOCTYPE html>\n" + keyword_comment(p), 1)
+    return html + nav("blog.html") + f"""
+<main id="main">
+
+<article class="post">
+  <header class="post-head wrap post-col">
+    <h1>{p["title"]}</h1>
+    <p class="post-meta">By {AUTHOR} &middot; <time datetime="{p["date"]}">{nice_date(p["date"])}</time></p>
+  </header>
+  <div class="wrap post-col">
+    {post_img(p, eager=True)}
+    <div class="post-body">
+{body.strip()}
+    </div>
+  </div>
+</article>
+""" + cites + cta("See the cells I paint",
+                  "Each painting comes with a title card that explains the science in a minute or less.",
+                  "exhibit.html", "View gallery", ("blog.html", "More posts")) + "\n</main>\n" + foot()
+
+
+def blog():
+    t = f"Blog: Biology, Science Art and Studying Cells | {SITE_NAME}"
+    d = "Posts on why biology feels hard, how I paint cells, and the experiments and teachers that made me love science."
+    items = [{"@type": "ListItem", "position": i, "name": p["title"], "url": SITE + p["slug"] + ".html"}
+             for i, p in enumerate(POSTS, 1)]
+    schema = [page_schema("Blog", "blog.html", t, d, {"mainEntity": {"@type": "ItemList", "itemListElement": items}}),
+              crumbs("Blog", "blog.html")]
+    cards = "\n".join(f"""      <a class="card post-card" href="{p["slug"]}.html">
+        {post_img(p)}
+        <h2>{p["title"]}</h2>
+        <p>{p["desc"]}</p>
+        <p class="post-meta"><time datetime="{p["date"]}">{nice_date(p["date"])}</time></p>
+      </a>""" for p in POSTS)
+    return head(t, d, "blog.html", schema) + nav("blog.html") + f"""
+<main id="main">
+
+<header class="page-hero blog-hero">
+  <div class="wrap">
+    <div class="section-head center">
+      <h1>Notes from my studio</h1>
+      <p class="lede">What I have learned about biology, painting cells and why so many students give up on science.</p>
+    </div>
+  </div>
+</header>
+
+<section class="post-list-sec">
+  <div class="wrap">
+    <div class="post-list">
+{cards}
+    </div>
+  </div>
+</section>
+""" + cta("See the cells I paint", "Each painting comes with a title card that explains the science.",
+          "exhibit.html", "View gallery") + "\n</main>\n" + foot()
+
+
 def sitemap():
     urls = "\n".join(f"  <url><loc>{SITE}{'' if h == 'index.html' else h}</loc><lastmod>{TODAY}</lastmod></url>" for h, _ in PAGES)
+    urls += "".join(f"\n  <url><loc>{SITE}{p['slug']}.html</loc><lastmod>{p['date']}</lastmod></url>" for p in POSTS)
     return f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}\n</urlset>\n'
 
 
@@ -1065,6 +1172,9 @@ def check_buttons(name, html):
 
 if __name__ == "__main__":
     out = {"index.html": index, "exhibit.html": exhibit, "artists.html": artists, "research.html": research, "about.html": about}
+    out["blog.html"] = blog
+    for _p in POSTS:
+        out[_p["slug"] + ".html"] = (lambda p=_p: post_page(p))
     for name, fn in out.items():
         html = fn()
         check_buttons(name, html)
